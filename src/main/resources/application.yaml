@@ -42,8 +42,10 @@ langchain4j:
   google-ai-gemini:
     chat-model:
       api-key: ${GEMINI_API_KEY}
-      model-name: ${MODEL_NAME:gemini-4-argon}
+      model-name: ${MODEL_NAME:gemini-3.5-flash-lite}
       temperature: 0.1
+      return-thinking: true
+      send-thinking: true
       max-output-tokens: 2048
       log-requests: false
       log-responses: false
